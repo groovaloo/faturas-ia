@@ -124,3 +124,7 @@ python -m faturas_ia ingest invoice.pdf
 Every company, tax number and address in this repository is invented. Tax numbers are random
 numbers with a valid check digit; any match with a real entity is a coincidence. Each sample is
 marked "FICTITIOUS SAMPLE".
+
+## License
+
+MIT. See [LICENSE](LICENSE).
