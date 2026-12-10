@@ -1,0 +1,43 @@
+{
+  "file": "fatura-02.pdf",
+  "layout": "C",
+  "format": "pdf",
+  "note": "",
+  "expected_issues": [],
+  "fields": {
+    "supplier_name": "Café Modelo Algarvio, Unipessoal Lda.",
+    "supplier_nif": "522741711",
+    "supplier_postcode": "8000-271",
+    "customer_name": "Consumidor final",
+    "customer_nif": "999999990",
+    "invoice_number": "FT 2026/485",
+    "invoice_date": "2026-03-01",
+    "atcud": "CTCVD22J-485",
+    "lines": [
+      {
+        "description": "Livro técnico de contabilidade",
+        "quantity": "6",
+        "unit_price": "24.90",
+        "vat_rate": "6",
+        "line_total": "149.40"
+      },
+      {
+        "description": "Refeição completa",
+        "quantity": "10",
+        "unit_price": "9.50",
+        "vat_rate": "13",
+        "line_total": "95.00"
+      },
+      {
+        "description": "Toner impressora laser",
+        "quantity": "1",
+        "unit_price": "62.90",
+        "vat_rate": "23",
+        "line_total": "62.90"
+      }
+    ],
+    "net_total": "307.30",
+    "vat_total": "35.78",
+    "total": "343.08"
+  }
+}

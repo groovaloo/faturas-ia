@@ -1,0 +1,29 @@
+{
+  "file": "fatura-04.png",
+  "layout": "B",
+  "format": "png",
+  "note": "",
+  "expected_issues": [],
+  "fields": {
+    "supplier_name": "Papelaria Exemplo do Norte, Lda.",
+    "supplier_nif": "566157985",
+    "supplier_postcode": "4700-321",
+    "customer_name": "Consumidor final",
+    "customer_nif": "999999990",
+    "invoice_number": "FT 2026/122",
+    "invoice_date": "2026-11-25",
+    "atcud": "QMNLD6J7-122",
+    "lines": [
+      {
+        "description": "Detergente multiusos 5 L",
+        "quantity": "2",
+        "unit_price": "11.40",
+        "vat_rate": "23",
+        "line_total": "22.80"
+      }
+    ],
+    "net_total": "22.80",
+    "vat_total": "5.24",
+    "total": "28.04"
+  }
+}

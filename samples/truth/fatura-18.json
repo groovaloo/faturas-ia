@@ -1,0 +1,29 @@
+{
+  "file": "fatura-18.pdf",
+  "layout": "A",
+  "format": "pdf",
+  "note": "island VAT rates, all correct",
+  "expected_issues": [],
+  "fields": {
+    "supplier_name": "Distribuidora Fictícia dos Açores, Lda.",
+    "supplier_nif": "566437120",
+    "supplier_postcode": "9500-150",
+    "customer_name": "Associação Cultural Exemplo",
+    "customer_nif": "544158229",
+    "invoice_number": "FT 2026/273",
+    "invoice_date": "2026-03-10",
+    "atcud": "7T6ZZ58G-273",
+    "lines": [
+      {
+        "description": "Azeite virgem extra 0,75 L",
+        "quantity": "1",
+        "unit_price": "8.45",
+        "vat_rate": "9",
+        "line_total": "8.45"
+      }
+    ],
+    "net_total": "8.45",
+    "vat_total": "0.76",
+    "total": "9.21"
+  }
+}

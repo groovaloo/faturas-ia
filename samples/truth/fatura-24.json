@@ -1,0 +1,59 @@
+{
+  "file": "fatura-24.png",
+  "layout": "A",
+  "format": "png",
+  "note": "Madeira supplier charging the mainland 23%",
+  "expected_issues": [
+    "vat_rate_invalid"
+  ],
+  "fields": {
+    "supplier_name": "Floricultura Exemplar Atlântica, Lda.",
+    "supplier_nif": "568575253",
+    "supplier_postcode": "9000-064",
+    "customer_name": "Escritório Amostra Contabilidade, Lda.",
+    "customer_nif": "584773269",
+    "invoice_number": "FT A2026/725",
+    "invoice_date": "2026-05-07",
+    "atcud": "ZHXGW4SR-725",
+    "lines": [
+      {
+        "description": "Toner impressora laser",
+        "quantity": "1",
+        "unit_price": "62.90",
+        "vat_rate": "23",
+        "line_total": "62.90"
+      },
+      {
+        "description": "Toner impressora laser",
+        "quantity": "1",
+        "unit_price": "62.90",
+        "vat_rate": "22",
+        "line_total": "62.90"
+      },
+      {
+        "description": "Serviço de manutenção informática (hora)",
+        "quantity": "1",
+        "unit_price": "35.00",
+        "vat_rate": "22",
+        "line_total": "35.00"
+      },
+      {
+        "description": "Cabo HDMI 2 m",
+        "quantity": "6",
+        "unit_price": "7.99",
+        "vat_rate": "22",
+        "line_total": "47.94"
+      },
+      {
+        "description": "Toner impressora laser",
+        "quantity": "6",
+        "unit_price": "62.90",
+        "vat_rate": "22",
+        "line_total": "377.40"
+      }
+    ],
+    "net_total": "586.14",
+    "vat_total": "129.58",
+    "total": "715.72"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "file": "fatura-29.pdf",
+  "layout": "C",
+  "format": "pdf",
+  "note": "customer NIF with wrong check digit",
+  "expected_issues": [
+    "customer_nif_invalid"
+  ],
+  "fields": {
+    "supplier_name": "Mercearia Fictícia da Praça, Lda.",
+    "supplier_nif": "581776658",
+    "supplier_postcode": "2400-118",
+    "customer_name": "Escritório Amostra Contabilidade, Lda.",
+    "customer_nif": "583287657",
+    "invoice_number": "FT A2026/301",
+    "invoice_date": "2026-04-16",
+    "atcud": "J9C7CWDS-301",
+    "lines": [
+      {
+        "description": "Resma papel A4 80 g",
+        "quantity": "6",
+        "unit_price": "4.35",
+        "vat_rate": "23",
+        "line_total": "26.10"
+      },
+      {
+        "description": "Livro técnico de contabilidade",
+        "quantity": "1",
+        "unit_price": "24.90",
+        "vat_rate": "6",
+        "line_total": "24.90"
+      },
+      {
+        "description": "Refeição completa",
+        "quantity": "10",
+        "unit_price": "9.50",
+        "vat_rate": "13",
+        "line_total": "95.00"
+      },
+      {
+        "description": "Resma papel A4 80 g",
+        "quantity": "2",
+        "unit_price": "4.35",
+        "vat_rate": "23",
+        "line_total": "8.70"
+      },
+      {
+        "description": "Vinho tinto 0,75 L",
+        "quantity": "10",
+        "unit_price": "6.20",
+        "vat_rate": "13",
+        "line_total": "62.00"
+      }
+    ],
+    "net_total": "216.70",
+    "vat_total": "29.90",
+    "total": "246.60"
+  }
+}

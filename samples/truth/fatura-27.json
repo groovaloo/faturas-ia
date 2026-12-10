@@ -1,0 +1,31 @@
+{
+  "file": "fatura-27.pdf",
+  "layout": "A",
+  "format": "pdf",
+  "note": "no ATCUD code (warning)",
+  "expected_issues": [
+    "atcud_missing"
+  ],
+  "fields": {
+    "supplier_name": "InfoTeste Serviços Informáticos, S.A.",
+    "supplier_nif": "589377337",
+    "supplier_postcode": "1050-099",
+    "customer_name": "Associação Cultural Exemplo",
+    "customer_nif": "544158229",
+    "invoice_number": "FT A2026/641",
+    "invoice_date": "2026-09-22",
+    "atcud": null,
+    "lines": [
+      {
+        "description": "Azeite virgem extra 0,75 L",
+        "quantity": "3",
+        "unit_price": "8.45",
+        "vat_rate": "13",
+        "line_total": "25.35"
+      }
+    ],
+    "net_total": "25.35",
+    "vat_total": "3.30",
+    "total": "28.65"
+  }
+}

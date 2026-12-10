@@ -1,0 +1,50 @@
+{
+  "file": "fatura-13.pdf",
+  "layout": "B",
+  "format": "pdf",
+  "note": "",
+  "expected_issues": [],
+  "fields": {
+    "supplier_name": "Mercearia Fictícia da Praça, Lda.",
+    "supplier_nif": "583993427",
+    "supplier_postcode": "2400-118",
+    "customer_name": "Escritório Amostra Contabilidade, Lda.",
+    "customer_nif": "584773269",
+    "invoice_number": "FAT 2026A/346",
+    "invoice_date": "2026-10-14",
+    "atcud": "ZZMX6L8R-346",
+    "lines": [
+      {
+        "description": "Serviço de manutenção informática (hora)",
+        "quantity": "1",
+        "unit_price": "35.00",
+        "vat_rate": "23",
+        "line_total": "35.00"
+      },
+      {
+        "description": "Refeição completa",
+        "quantity": "4",
+        "unit_price": "9.50",
+        "vat_rate": "13",
+        "line_total": "38.00"
+      },
+      {
+        "description": "Vinho tinto 0,75 L",
+        "quantity": "3",
+        "unit_price": "6.20",
+        "vat_rate": "13",
+        "line_total": "18.60"
+      },
+      {
+        "description": "Azeite virgem extra 0,75 L",
+        "quantity": "2",
+        "unit_price": "8.45",
+        "vat_rate": "13",
+        "line_total": "16.90"
+      }
+    ],
+    "net_total": "108.50",
+    "vat_total": "17.61",
+    "total": "126.11"
+  }
+}

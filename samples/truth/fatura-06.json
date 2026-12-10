@@ -1,0 +1,36 @@
+{
+  "file": "fatura-06.pdf",
+  "layout": "A",
+  "format": "pdf",
+  "note": "",
+  "expected_issues": [],
+  "fields": {
+    "supplier_name": "Papelaria Exemplo do Norte, Lda.",
+    "supplier_nif": "587610190",
+    "supplier_postcode": "4700-321",
+    "customer_name": "Associação Cultural Exemplo",
+    "customer_nif": "544158229",
+    "invoice_number": "FT 2026/27",
+    "invoice_date": "2026-05-28",
+    "atcud": "DZDC73X6-27",
+    "lines": [
+      {
+        "description": "Refeição completa",
+        "quantity": "10",
+        "unit_price": "9.50",
+        "vat_rate": "13",
+        "line_total": "95.00"
+      },
+      {
+        "description": "Azeite virgem extra 0,75 L",
+        "quantity": "2",
+        "unit_price": "8.45",
+        "vat_rate": "13",
+        "line_total": "16.90"
+      }
+    ],
+    "net_total": "111.90",
+    "vat_total": "14.55",
+    "total": "126.45"
+  }
+}

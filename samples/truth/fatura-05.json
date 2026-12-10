@@ -1,0 +1,36 @@
+{
+  "file": "fatura-05.pdf",
+  "layout": "C",
+  "format": "pdf",
+  "note": "",
+  "expected_issues": [],
+  "fields": {
+    "supplier_name": "Café Modelo Algarvio, Unipessoal Lda.",
+    "supplier_nif": "569698618",
+    "supplier_postcode": "8000-271",
+    "customer_name": "Clínica Veterinária Fictícia, Lda.",
+    "customer_nif": "578908816",
+    "invoice_number": "FT A2026/87",
+    "invoice_date": "2026-08-01",
+    "atcud": "GXVM4FFZ-87",
+    "lines": [
+      {
+        "description": "Serviço de manutenção informática (hora)",
+        "quantity": "6",
+        "unit_price": "35.00",
+        "vat_rate": "23",
+        "line_total": "210.00"
+      },
+      {
+        "description": "Prato do dia",
+        "quantity": "10",
+        "unit_price": "8.00",
+        "vat_rate": "13",
+        "line_total": "80.00"
+      }
+    ],
+    "net_total": "290.00",
+    "vat_total": "58.70",
+    "total": "348.70"
+  }
+}

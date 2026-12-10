@@ -1,0 +1,36 @@
+{
+  "file": "fatura-10.pdf",
+  "layout": "B",
+  "format": "pdf",
+  "note": "",
+  "expected_issues": [],
+  "fields": {
+    "supplier_name": "Oficina Demonstração Silva & Costa, Lda.",
+    "supplier_nif": "545273633",
+    "supplier_postcode": "3800-045",
+    "customer_name": "Associação Cultural Exemplo",
+    "customer_nif": "544158229",
+    "invoice_number": "FT A2026/138",
+    "invoice_date": "2026-08-14",
+    "atcud": "Z8DB55J8-138",
+    "lines": [
+      {
+        "description": "Resma papel A4 80 g",
+        "quantity": "1",
+        "unit_price": "4.35",
+        "vat_rate": "23",
+        "line_total": "4.35"
+      },
+      {
+        "description": "Licença anual de software de gestão",
+        "quantity": "3",
+        "unit_price": "180.00",
+        "vat_rate": "23",
+        "line_total": "540.00"
+      }
+    ],
+    "net_total": "544.35",
+    "vat_total": "125.20",
+    "total": "669.55"
+  }
+}

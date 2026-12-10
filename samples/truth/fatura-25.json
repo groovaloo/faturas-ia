@@ -1,0 +1,45 @@
+{
+  "file": "fatura-25.pdf",
+  "layout": "B",
+  "format": "pdf",
+  "note": "VAT total 0.50 too high",
+  "expected_issues": [
+    "vat_total_mismatch"
+  ],
+  "fields": {
+    "supplier_name": "Café Modelo Algarvio, Unipessoal Lda.",
+    "supplier_nif": "526910089",
+    "supplier_postcode": "8000-271",
+    "customer_name": "Clínica Veterinária Fictícia, Lda.",
+    "customer_nif": "578908816",
+    "invoice_number": "FT A2026/909",
+    "invoice_date": "2026-02-27",
+    "atcud": "XZPDNWX2-909",
+    "lines": [
+      {
+        "description": "Refeição completa",
+        "quantity": "3",
+        "unit_price": "9.50",
+        "vat_rate": "13",
+        "line_total": "28.50"
+      },
+      {
+        "description": "Vinho tinto 0,75 L",
+        "quantity": "3",
+        "unit_price": "6.20",
+        "vat_rate": "13",
+        "line_total": "18.60"
+      },
+      {
+        "description": "Serviço de manutenção informática (hora)",
+        "quantity": "6",
+        "unit_price": "35.00",
+        "vat_rate": "23",
+        "line_total": "210.00"
+      }
+    ],
+    "net_total": "257.10",
+    "vat_total": "54.92",
+    "total": "312.02"
+  }
+}

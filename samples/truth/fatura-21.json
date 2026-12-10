@@ -1,0 +1,31 @@
+{
+  "file": "fatura-21.pdf",
+  "layout": "A",
+  "format": "pdf",
+  "note": "one line total does not match quantity x price",
+  "expected_issues": [
+    "line_math"
+  ],
+  "fields": {
+    "supplier_name": "Papelaria Exemplo do Norte, Lda.",
+    "supplier_nif": "581885210",
+    "supplier_postcode": "4700-321",
+    "customer_name": "Escritório Amostra Contabilidade, Lda.",
+    "customer_nif": "584773269",
+    "invoice_number": "FT 2026/204",
+    "invoice_date": "2026-11-03",
+    "atcud": "PG4WD4MF-204",
+    "lines": [
+      {
+        "description": "Livro técnico de contabilidade",
+        "quantity": "6",
+        "unit_price": "24.90",
+        "vat_rate": "6",
+        "line_total": "159.40"
+      }
+    ],
+    "net_total": "159.40",
+    "vat_total": "9.56",
+    "total": "168.96"
+  }
+}

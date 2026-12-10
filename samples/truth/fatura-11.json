@@ -1,0 +1,29 @@
+{
+  "file": "fatura-11.pdf",
+  "layout": "C",
+  "format": "pdf",
+  "note": "",
+  "expected_issues": [],
+  "fields": {
+    "supplier_name": "InfoTeste Serviços Informáticos, S.A.",
+    "supplier_nif": "513586539",
+    "supplier_postcode": "1050-099",
+    "customer_name": "Consumidor final",
+    "customer_nif": "999999990",
+    "invoice_number": "FAT 2026A/865",
+    "invoice_date": "2026-03-17",
+    "atcud": "9SWH5TK3-865",
+    "lines": [
+      {
+        "description": "Refeição completa",
+        "quantity": "6",
+        "unit_price": "9.50",
+        "vat_rate": "13",
+        "line_total": "57.00"
+      }
+    ],
+    "net_total": "57.00",
+    "vat_total": "7.41",
+    "total": "64.41"
+  }
+}

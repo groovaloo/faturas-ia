@@ -1,0 +1,5 @@
+# The application itself uses only the Python standard library,
+# plus poppler-utils (pdftotext) and tesseract-ocr with Portuguese data.
+# These two are only for samples/generate.py (making the fictitious invoices):
+reportlab==4.1.0
+pillow==10.2.0

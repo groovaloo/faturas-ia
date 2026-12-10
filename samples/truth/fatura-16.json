@@ -1,0 +1,29 @@
+{
+  "file": "fatura-16.png",
+  "layout": "B",
+  "format": "png",
+  "note": "island VAT rates, all correct",
+  "expected_issues": [],
+  "fields": {
+    "supplier_name": "Floricultura Exemplar Atlântica, Lda.",
+    "supplier_nif": "590428462",
+    "supplier_postcode": "9000-064",
+    "customer_name": "Consumidor final",
+    "customer_nif": "999999990",
+    "invoice_number": "FT A2026/441",
+    "invoice_date": "2026-02-14",
+    "atcud": "3N4JSHVJ-441",
+    "lines": [
+      {
+        "description": "Detergente multiusos 5 L",
+        "quantity": "1",
+        "unit_price": "11.40",
+        "vat_rate": "22",
+        "line_total": "11.40"
+      }
+    ],
+    "net_total": "11.40",
+    "vat_total": "2.51",
+    "total": "13.91"
+  }
+}

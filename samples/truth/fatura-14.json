@@ -1,0 +1,57 @@
+{
+  "file": "fatura-14.pdf",
+  "layout": "C",
+  "format": "pdf",
+  "note": "",
+  "expected_issues": [],
+  "fields": {
+    "supplier_name": "Mercearia Fictícia da Praça, Lda.",
+    "supplier_nif": "565855751",
+    "supplier_postcode": "2400-118",
+    "customer_name": "Consumidor final",
+    "customer_nif": "999999990",
+    "invoice_number": "FT 2026/778",
+    "invoice_date": "2026-03-20",
+    "atcud": "XSJX5JCF-778",
+    "lines": [
+      {
+        "description": "Serviço de manutenção informática (hora)",
+        "quantity": "10",
+        "unit_price": "35.00",
+        "vat_rate": "23",
+        "line_total": "350.00"
+      },
+      {
+        "description": "Água mineral 1,5 L (pack 6)",
+        "quantity": "10",
+        "unit_price": "2.94",
+        "vat_rate": "6",
+        "line_total": "29.40"
+      },
+      {
+        "description": "Cabo HDMI 2 m",
+        "quantity": "4",
+        "unit_price": "7.99",
+        "vat_rate": "23",
+        "line_total": "31.96"
+      },
+      {
+        "description": "Fruta da época (kg)",
+        "quantity": "1.25",
+        "unit_price": "1.85",
+        "vat_rate": "6",
+        "line_total": "2.31"
+      },
+      {
+        "description": "Toner impressora laser",
+        "quantity": "2",
+        "unit_price": "62.90",
+        "vat_rate": "23",
+        "line_total": "125.80"
+      }
+    ],
+    "net_total": "539.47",
+    "vat_total": "118.68",
+    "total": "658.15"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "file": "fatura-26.pdf",
+  "layout": "C",
+  "format": "pdf",
+  "note": "date in the future",
+  "expected_issues": [
+    "date_in_future"
+  ],
+  "fields": {
+    "supplier_name": "Papelaria Exemplo do Norte, Lda.",
+    "supplier_nif": "528022555",
+    "supplier_postcode": "4700-321",
+    "customer_name": "Consumidor final",
+    "customer_nif": "999999990",
+    "invoice_number": "FT 2026/274",
+    "invoice_date": "2027-02-15",
+    "atcud": "57CSRLFT-274",
+    "lines": [
+      {
+        "description": "Prato do dia",
+        "quantity": "3",
+        "unit_price": "8.00",
+        "vat_rate": "13",
+        "line_total": "24.00"
+      },
+      {
+        "description": "Água mineral 1,5 L (pack 6)",
+        "quantity": "6",
+        "unit_price": "2.94",
+        "vat_rate": "6",
+        "line_total": "17.64"
+      },
+      {
+        "description": "Refeição completa",
+        "quantity": "4",
+        "unit_price": "9.50",
+        "vat_rate": "13",
+        "line_total": "38.00"
+      },
+      {
+        "description": "Água mineral 1,5 L (pack 6)",
+        "quantity": "1",
+        "unit_price": "2.94",
+        "vat_rate": "6",
+        "line_total": "2.94"
+      }
+    ],
+    "net_total": "82.58",
+    "vat_total": "9.29",
+    "total": "91.87"
+  }
+}

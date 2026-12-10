@@ -1,0 +1,50 @@
+{
+  "file": "fatura-09.pdf",
+  "layout": "A",
+  "format": "pdf",
+  "note": "",
+  "expected_issues": [],
+  "fields": {
+    "supplier_name": "Papelaria Exemplo do Norte, Lda.",
+    "supplier_nif": "584548990",
+    "supplier_postcode": "4700-321",
+    "customer_name": "Associação Cultural Exemplo",
+    "customer_nif": "544158229",
+    "invoice_number": "FAT 2026A/886",
+    "invoice_date": "2026-08-06",
+    "atcud": "FW8JSM7C-886",
+    "lines": [
+      {
+        "description": "Livro técnico de contabilidade",
+        "quantity": "2",
+        "unit_price": "24.90",
+        "vat_rate": "6",
+        "line_total": "49.80"
+      },
+      {
+        "description": "Refeição completa",
+        "quantity": "6",
+        "unit_price": "9.50",
+        "vat_rate": "13",
+        "line_total": "57.00"
+      },
+      {
+        "description": "Toner impressora laser",
+        "quantity": "3",
+        "unit_price": "62.90",
+        "vat_rate": "23",
+        "line_total": "188.70"
+      },
+      {
+        "description": "Resma papel A4 80 g",
+        "quantity": "10",
+        "unit_price": "4.35",
+        "vat_rate": "23",
+        "line_total": "43.50"
+      }
+    ],
+    "net_total": "339.00",
+    "vat_total": "63.81",
+    "total": "402.81"
+  }
+}

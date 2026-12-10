@@ -1,0 +1,45 @@
+{
+  "file": "fatura-23.pdf",
+  "layout": "C",
+  "format": "pdf",
+  "note": "21% is not a Portuguese VAT rate",
+  "expected_issues": [
+    "vat_rate_invalid"
+  ],
+  "fields": {
+    "supplier_name": "Café Modelo Algarvio, Unipessoal Lda.",
+    "supplier_nif": "531871940",
+    "supplier_postcode": "8000-271",
+    "customer_name": "Escritório Amostra Contabilidade, Lda.",
+    "customer_nif": "584773269",
+    "invoice_number": "FT 2026/17",
+    "invoice_date": "2026-08-21",
+    "atcud": "9QWTTQ9K-17",
+    "lines": [
+      {
+        "description": "Cabo HDMI 2 m",
+        "quantity": "10",
+        "unit_price": "7.99",
+        "vat_rate": "21",
+        "line_total": "79.90"
+      },
+      {
+        "description": "Fruta da época (kg)",
+        "quantity": "1.25",
+        "unit_price": "1.85",
+        "vat_rate": "6",
+        "line_total": "2.31"
+      },
+      {
+        "description": "Vinho tinto 0,75 L",
+        "quantity": "6",
+        "unit_price": "6.20",
+        "vat_rate": "13",
+        "line_total": "37.20"
+      }
+    ],
+    "net_total": "119.41",
+    "vat_total": "21.76",
+    "total": "141.17"
+  }
+}

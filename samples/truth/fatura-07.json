@@ -1,0 +1,50 @@
+{
+  "file": "fatura-07.pdf",
+  "layout": "B",
+  "format": "pdf",
+  "note": "",
+  "expected_issues": [],
+  "fields": {
+    "supplier_name": "Café Modelo Algarvio, Unipessoal Lda.",
+    "supplier_nif": "577824708",
+    "supplier_postcode": "8000-271",
+    "customer_name": "Consumidor final",
+    "customer_nif": "999999990",
+    "invoice_number": "FT A2026/896",
+    "invoice_date": "2026-05-09",
+    "atcud": "DGL9FNKZ-896",
+    "lines": [
+      {
+        "description": "Vinho tinto 0,75 L",
+        "quantity": "6",
+        "unit_price": "6.20",
+        "vat_rate": "13",
+        "line_total": "37.20"
+      },
+      {
+        "description": "Fruta da época (kg)",
+        "quantity": "0.5",
+        "unit_price": "1.85",
+        "vat_rate": "6",
+        "line_total": "0.93"
+      },
+      {
+        "description": "Refeição completa",
+        "quantity": "1",
+        "unit_price": "9.50",
+        "vat_rate": "13",
+        "line_total": "9.50"
+      },
+      {
+        "description": "Refeição completa",
+        "quantity": "6",
+        "unit_price": "9.50",
+        "vat_rate": "13",
+        "line_total": "57.00"
+      }
+    ],
+    "net_total": "104.63",
+    "vat_total": "13.54",
+    "total": "118.17"
+  }
+}

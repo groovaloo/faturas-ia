@@ -1,0 +1,29 @@
+{
+  "file": "fatura-15.pdf",
+  "layout": "A",
+  "format": "pdf",
+  "note": "",
+  "expected_issues": [],
+  "fields": {
+    "supplier_name": "InfoTeste Serviços Informáticos, S.A.",
+    "supplier_nif": "570172284",
+    "supplier_postcode": "1050-099",
+    "customer_name": "Clínica Veterinária Fictícia, Lda.",
+    "customer_nif": "578908816",
+    "invoice_number": "FAT 2026A/358",
+    "invoice_date": "2026-03-08",
+    "atcud": "C9DPSPC4-358",
+    "lines": [
+      {
+        "description": "Azeite virgem extra 0,75 L",
+        "quantity": "2",
+        "unit_price": "8.45",
+        "vat_rate": "13",
+        "line_total": "16.90"
+      }
+    ],
+    "net_total": "16.90",
+    "vat_total": "2.20",
+    "total": "19.10"
+  }
+}

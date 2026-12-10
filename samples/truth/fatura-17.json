@@ -1,0 +1,36 @@
+{
+  "file": "fatura-17.pdf",
+  "layout": "C",
+  "format": "pdf",
+  "note": "island VAT rates, all correct",
+  "expected_issues": [],
+  "fields": {
+    "supplier_name": "Floricultura Exemplar Atlântica, Lda.",
+    "supplier_nif": "515525456",
+    "supplier_postcode": "9000-064",
+    "customer_name": "Clínica Veterinária Fictícia, Lda.",
+    "customer_nif": "578908816",
+    "invoice_number": "FT 2026/162",
+    "invoice_date": "2026-06-10",
+    "atcud": "L9G55MBT-162",
+    "lines": [
+      {
+        "description": "Livro técnico de contabilidade",
+        "quantity": "10",
+        "unit_price": "24.90",
+        "vat_rate": "4",
+        "line_total": "249.00"
+      },
+      {
+        "description": "Fruta da época (kg)",
+        "quantity": "2",
+        "unit_price": "1.85",
+        "vat_rate": "4",
+        "line_total": "3.70"
+      }
+    ],
+    "net_total": "252.70",
+    "vat_total": "10.11",
+    "total": "262.81"
+  }
+}

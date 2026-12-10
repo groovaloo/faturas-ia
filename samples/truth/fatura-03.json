@@ -1,0 +1,43 @@
+{
+  "file": "fatura-03.pdf",
+  "layout": "A",
+  "format": "pdf",
+  "note": "",
+  "expected_issues": [],
+  "fields": {
+    "supplier_name": "Mercearia Fictícia da Praça, Lda.",
+    "supplier_nif": "597303479",
+    "supplier_postcode": "2400-118",
+    "customer_name": "Associação Cultural Exemplo",
+    "customer_nif": "544158229",
+    "invoice_number": "FT 2026/520",
+    "invoice_date": "2026-03-17",
+    "atcud": "6PBQMQWN-520",
+    "lines": [
+      {
+        "description": "Serviço de manutenção informática (hora)",
+        "quantity": "6",
+        "unit_price": "35.00",
+        "vat_rate": "23",
+        "line_total": "210.00"
+      },
+      {
+        "description": "Água mineral 1,5 L (pack 6)",
+        "quantity": "1",
+        "unit_price": "2.94",
+        "vat_rate": "6",
+        "line_total": "2.94"
+      },
+      {
+        "description": "Toner impressora laser",
+        "quantity": "3",
+        "unit_price": "62.90",
+        "vat_rate": "23",
+        "line_total": "188.70"
+      }
+    ],
+    "net_total": "401.64",
+    "vat_total": "91.88",
+    "total": "493.52"
+  }
+}

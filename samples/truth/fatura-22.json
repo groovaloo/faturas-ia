@@ -1,0 +1,38 @@
+{
+  "file": "fatura-22.pdf",
+  "layout": "B",
+  "format": "pdf",
+  "note": "total is 1.00 more than net + VAT",
+  "expected_issues": [
+    "total_mismatch"
+  ],
+  "fields": {
+    "supplier_name": "Café Modelo Algarvio, Unipessoal Lda.",
+    "supplier_nif": "552902950",
+    "supplier_postcode": "8000-271",
+    "customer_name": "Escritório Amostra Contabilidade, Lda.",
+    "customer_nif": "584773269",
+    "invoice_number": "FT A2026/266",
+    "invoice_date": "2026-08-26",
+    "atcud": "K2654NHX-266",
+    "lines": [
+      {
+        "description": "Refeição completa",
+        "quantity": "10",
+        "unit_price": "9.50",
+        "vat_rate": "13",
+        "line_total": "95.00"
+      },
+      {
+        "description": "Fruta da época (kg)",
+        "quantity": "3.4",
+        "unit_price": "1.85",
+        "vat_rate": "6",
+        "line_total": "6.29"
+      }
+    ],
+    "net_total": "101.29",
+    "vat_total": "12.73",
+    "total": "115.02"
+  }
+}

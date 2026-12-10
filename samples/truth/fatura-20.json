@@ -1,0 +1,38 @@
+{
+  "file": "fatura-20.png",
+  "layout": "C",
+  "format": "png",
+  "note": "supplier NIF with wrong check digit",
+  "expected_issues": [
+    "supplier_nif_invalid"
+  ],
+  "fields": {
+    "supplier_name": "Café Modelo Algarvio, Unipessoal Lda.",
+    "supplier_nif": "588210423",
+    "supplier_postcode": "8000-271",
+    "customer_name": "Clínica Veterinária Fictícia, Lda.",
+    "customer_nif": "578908816",
+    "invoice_number": "FT A2026/170",
+    "invoice_date": "2026-11-08",
+    "atcud": "GRLC2VWQ-170",
+    "lines": [
+      {
+        "description": "Detergente multiusos 5 L",
+        "quantity": "6",
+        "unit_price": "11.40",
+        "vat_rate": "23",
+        "line_total": "68.40"
+      },
+      {
+        "description": "Azeite virgem extra 0,75 L",
+        "quantity": "1",
+        "unit_price": "8.45",
+        "vat_rate": "13",
+        "line_total": "8.45"
+      }
+    ],
+    "net_total": "76.85",
+    "vat_total": "16.83",
+    "total": "93.68"
+  }
+}

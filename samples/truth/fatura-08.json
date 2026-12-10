@@ -1,0 +1,57 @@
+{
+  "file": "fatura-08.png",
+  "layout": "C",
+  "format": "png",
+  "note": "",
+  "expected_issues": [],
+  "fields": {
+    "supplier_name": "Papelaria Exemplo do Norte, Lda.",
+    "supplier_nif": "549178490",
+    "supplier_postcode": "4700-321",
+    "customer_name": "Clínica Veterinária Fictícia, Lda.",
+    "customer_nif": "578908816",
+    "invoice_number": "FT 2026/123",
+    "invoice_date": "2026-11-10",
+    "atcud": "QD2VRDQF-123",
+    "lines": [
+      {
+        "description": "Pão de mistura (kg)",
+        "quantity": "1.25",
+        "unit_price": "2.60",
+        "vat_rate": "6",
+        "line_total": "3.25"
+      },
+      {
+        "description": "Serviço de manutenção informática (hora)",
+        "quantity": "1",
+        "unit_price": "35.00",
+        "vat_rate": "23",
+        "line_total": "35.00"
+      },
+      {
+        "description": "Licença anual de software de gestão",
+        "quantity": "10",
+        "unit_price": "180.00",
+        "vat_rate": "23",
+        "line_total": "1800.00"
+      },
+      {
+        "description": "Prato do dia",
+        "quantity": "1",
+        "unit_price": "8.00",
+        "vat_rate": "13",
+        "line_total": "8.00"
+      },
+      {
+        "description": "Toner impressora laser",
+        "quantity": "6",
+        "unit_price": "62.90",
+        "vat_rate": "23",
+        "line_total": "377.40"
+      }
+    ],
+    "net_total": "2223.65",
+    "vat_total": "510.09",
+    "total": "2733.74"
+  }
+}
