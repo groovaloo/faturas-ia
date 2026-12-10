@@ -11,9 +11,10 @@ import mimetypes
 import secrets
 from http.server import BaseHTTPRequestHandler, HTTPServer
 from pathlib import Path
-from urllib.parse import parse_qs, urlparse
+from urllib.parse import parse_qs, quote_plus, urlparse
 
 from .extract import IMAGE_SUFFIXES
+from .model import Invoice
 from .store import ApprovalRefused, Store
 
 FIELDS = [
@@ -123,7 +124,7 @@ def make_handler(store: Store, inbox: Path | None, ingest_file, token: str):
                         "<th>Number</th><th>Total</th><th>Approved by</th><th>When</th><th>Fields corrected</th></tr>"
                         + rows + "</table>")
 
-        def review_page(self, item: dict, flash: str) -> bytes:
+        def review_page(self, item: dict, flash: str, reviewer: str = "") -> bytes:
             data = item["extracted"]
             source = Path(item["source_file"])
             if source.suffix.lower() in IMAGE_SUFFIXES:
@@ -146,7 +147,8 @@ def make_handler(store: Store, inbox: Path | None, ingest_file, token: str):
                     f"<h2>Alerts</h2>{alerts}<h2>Fields</h2><table>{fields}</table>"
                     "<h2>Lines</h2><table><tr><th>Description</th><th>Qty</th><th>Unit price</th>"
                     f"<th>VAT %</th><th>Net</th></tr>{line_rows}</table>"
-                    "<p><label>Your name: <input type=text name=reviewer required style=width:auto></label></p>"
+                    "<p><label>Your name: <input type=text name=reviewer required style=width:auto "
+                    f'value="{esc(reviewer)}"></label></p>'
                     "<p><label><input type=checkbox name=acknowledge value=yes> I checked the alerts above "
                     "and approve anyway</label></p>"
                     "<p><button class=approve name=action value=approve>Approve and save</button>"
@@ -179,9 +181,13 @@ def make_handler(store: Store, inbox: Path | None, ingest_file, token: str):
                 except ApprovalRefused as refusal:
                     item = store.get_pending(pending_id)
                     if item is None:
-                        return self.redirect("/?msg=" + str(refusal).replace(" ", "+"))
-                    item = dict(item, extracted=form_to_invoice(form))
-                    return self.send(422, self.review_page(item, f"Not saved: {refusal}"))
+                        return self.redirect("/?msg=" + quote_plus(str(refusal)))
+                    # Show the reviewer's own edits, with the alerts recomputed for them.
+                    edited = form_to_invoice(form)
+                    invoice, problems = Invoice.from_dict(edited)
+                    issues = [i.to_dict() for i in store.review_issues(invoice)]
+                    item = dict(item, extracted=edited, parse_problems=problems, issues=issues)
+                    return self.send(422, self.review_page(item, f"Not saved: {refusal}", value("reviewer")))
             return self.send(404, page("Not found", "<p>Not found.</p>"))
 
     return Handler

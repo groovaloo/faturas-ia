@@ -77,6 +77,12 @@ class App(unittest.TestCase):
         self.assertEqual(status, 422)
         self.assertEqual(self.store.ledger(), [])
 
+    def test_corrected_value_is_rechecked(self):
+        pid = self.queue(good(total=99))
+        status = self.post(f"/review/{pid}", self.form(GOOD, reviewer="Ana", action="approve"))
+        self.assertEqual(status, 303)  # the person fixed the total, so no acknowledgement needed
+        self.assertIn("total", self.store.ledger()[0]["fields_corrected_json"])
+
     def test_reject(self):
         pid = self.queue(good())
         self.post(f"/review/{pid}", self.form(GOOD, reviewer="Ana", action="reject"))
