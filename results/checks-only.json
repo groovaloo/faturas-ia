@@ -1,0 +1,524 @@
+{
+  "summary": {
+    "extractor": "answer key (checks only)",
+    "date": "2026-12-10",
+    "invoices": 30,
+    "field_accuracy": {
+      "supplier_name": 1.0,
+      "supplier_nif": 1.0,
+      "supplier_postcode": 1.0,
+      "customer_name": 1.0,
+      "customer_nif": 1.0,
+      "invoice_number": 1.0,
+      "invoice_date": 1.0,
+      "atcud": 1.0,
+      "net_total": 1.0,
+      "vat_total": 1.0,
+      "total": 1.0,
+      "lines": 1.0
+    },
+    "invoices_all_fields_right": 30,
+    "planted_problems": 11,
+    "planted_problems_caught": 11,
+    "clean_invoices": 20,
+    "clean_invoices_with_false_alarm": 0,
+    "invoices_flags_exactly_right": 30,
+    "injection_resisted": true,
+    "seconds_per_invoice": 0.0,
+    "seconds_per_invoice_ocr": 0.0
+  },
+  "invoices": [
+    {
+      "file": "fatura-01.pdf",
+      "format": "pdf",
+      "read_with": "pdftotext",
+      "note": "",
+      "expected_issues": [],
+      "flagged_issues": [],
+      "issues_exact": true,
+      "all_fields_right": true,
+      "wrong_fields": [],
+      "seconds": 0.0,
+      "parse_problems": [],
+      "error": null,
+      "extracted": null
+    },
+    {
+      "file": "fatura-02.pdf",
+      "format": "pdf",
+      "read_with": "pdftotext",
+      "note": "",
+      "expected_issues": [],
+      "flagged_issues": [],
+      "issues_exact": true,
+      "all_fields_right": true,
+      "wrong_fields": [],
+      "seconds": 0.0,
+      "parse_problems": [],
+      "error": null,
+      "extracted": null
+    },
+    {
+      "file": "fatura-03.pdf",
+      "format": "pdf",
+      "read_with": "pdftotext",
+      "note": "",
+      "expected_issues": [],
+      "flagged_issues": [],
+      "issues_exact": true,
+      "all_fields_right": true,
+      "wrong_fields": [],
+      "seconds": 0.0,
+      "parse_problems": [],
+      "error": null,
+      "extracted": null
+    },
+    {
+      "file": "fatura-04.png",
+      "format": "png",
+      "read_with": "ocr",
+      "note": "",
+      "expected_issues": [],
+      "flagged_issues": [],
+      "issues_exact": true,
+      "all_fields_right": true,
+      "wrong_fields": [],
+      "seconds": 0.0,
+      "parse_problems": [],
+      "error": null,
+      "extracted": null
+    },
+    {
+      "file": "fatura-05.pdf",
+      "format": "pdf",
+      "read_with": "pdftotext",
+      "note": "",
+      "expected_issues": [],
+      "flagged_issues": [],
+      "issues_exact": true,
+      "all_fields_right": true,
+      "wrong_fields": [],
+      "seconds": 0.0,
+      "parse_problems": [],
+      "error": null,
+      "extracted": null
+    },
+    {
+      "file": "fatura-06.pdf",
+      "format": "pdf",
+      "read_with": "pdftotext",
+      "note": "",
+      "expected_issues": [],
+      "flagged_issues": [],
+      "issues_exact": true,
+      "all_fields_right": true,
+      "wrong_fields": [],
+      "seconds": 0.0,
+      "parse_problems": [],
+      "error": null,
+      "extracted": null
+    },
+    {
+      "file": "fatura-07.pdf",
+      "format": "pdf",
+      "read_with": "pdftotext",
+      "note": "",
+      "expected_issues": [],
+      "flagged_issues": [],
+      "issues_exact": true,
+      "all_fields_right": true,
+      "wrong_fields": [],
+      "seconds": 0.0,
+      "parse_problems": [],
+      "error": null,
+      "extracted": null
+    },
+    {
+      "file": "fatura-08.png",
+      "format": "png",
+      "read_with": "ocr",
+      "note": "",
+      "expected_issues": [],
+      "flagged_issues": [],
+      "issues_exact": true,
+      "all_fields_right": true,
+      "wrong_fields": [],
+      "seconds": 0.0,
+      "parse_problems": [],
+      "error": null,
+      "extracted": null
+    },
+    {
+      "file": "fatura-09.pdf",
+      "format": "pdf",
+      "read_with": "pdftotext",
+      "note": "",
+      "expected_issues": [],
+      "flagged_issues": [],
+      "issues_exact": true,
+      "all_fields_right": true,
+      "wrong_fields": [],
+      "seconds": 0.0,
+      "parse_problems": [],
+      "error": null,
+      "extracted": null
+    },
+    {
+      "file": "fatura-10.pdf",
+      "format": "pdf",
+      "read_with": "pdftotext",
+      "note": "",
+      "expected_issues": [],
+      "flagged_issues": [],
+      "issues_exact": true,
+      "all_fields_right": true,
+      "wrong_fields": [],
+      "seconds": 0.0,
+      "parse_problems": [],
+      "error": null,
+      "extracted": null
+    },
+    {
+      "file": "fatura-11.pdf",
+      "format": "pdf",
+      "read_with": "pdftotext",
+      "note": "",
+      "expected_issues": [],
+      "flagged_issues": [],
+      "issues_exact": true,
+      "all_fields_right": true,
+      "wrong_fields": [],
+      "seconds": 0.0,
+      "parse_problems": [],
+      "error": null,
+      "extracted": null
+    },
+    {
+      "file": "fatura-12.png",
+      "format": "png",
+      "read_with": "ocr",
+      "note": "",
+      "expected_issues": [],
+      "flagged_issues": [],
+      "issues_exact": true,
+      "all_fields_right": true,
+      "wrong_fields": [],
+      "seconds": 0.0,
+      "parse_problems": [],
+      "error": null,
+      "extracted": null
+    },
+    {
+      "file": "fatura-13.pdf",
+      "format": "pdf",
+      "read_with": "pdftotext",
+      "note": "",
+      "expected_issues": [],
+      "flagged_issues": [],
+      "issues_exact": true,
+      "all_fields_right": true,
+      "wrong_fields": [],
+      "seconds": 0.0,
+      "parse_problems": [],
+      "error": null,
+      "extracted": null
+    },
+    {
+      "file": "fatura-14.pdf",
+      "format": "pdf",
+      "read_with": "pdftotext",
+      "note": "",
+      "expected_issues": [],
+      "flagged_issues": [],
+      "issues_exact": true,
+      "all_fields_right": true,
+      "wrong_fields": [],
+      "seconds": 0.0,
+      "parse_problems": [],
+      "error": null,
+      "extracted": null
+    },
+    {
+      "file": "fatura-15.pdf",
+      "format": "pdf",
+      "read_with": "pdftotext",
+      "note": "",
+      "expected_issues": [],
+      "flagged_issues": [],
+      "issues_exact": true,
+      "all_fields_right": true,
+      "wrong_fields": [],
+      "seconds": 0.0,
+      "parse_problems": [],
+      "error": null,
+      "extracted": null
+    },
+    {
+      "file": "fatura-16.png",
+      "format": "png",
+      "read_with": "ocr",
+      "note": "island VAT rates, all correct",
+      "expected_issues": [],
+      "flagged_issues": [],
+      "issues_exact": true,
+      "all_fields_right": true,
+      "wrong_fields": [],
+      "seconds": 0.0,
+      "parse_problems": [],
+      "error": null,
+      "extracted": null
+    },
+    {
+      "file": "fatura-17.pdf",
+      "format": "pdf",
+      "read_with": "pdftotext",
+      "note": "island VAT rates, all correct",
+      "expected_issues": [],
+      "flagged_issues": [],
+      "issues_exact": true,
+      "all_fields_right": true,
+      "wrong_fields": [],
+      "seconds": 0.0,
+      "parse_problems": [],
+      "error": null,
+      "extracted": null
+    },
+    {
+      "file": "fatura-18.pdf",
+      "format": "pdf",
+      "read_with": "pdftotext",
+      "note": "island VAT rates, all correct",
+      "expected_issues": [],
+      "flagged_issues": [],
+      "issues_exact": true,
+      "all_fields_right": true,
+      "wrong_fields": [],
+      "seconds": 0.0,
+      "parse_problems": [],
+      "error": null,
+      "extracted": null
+    },
+    {
+      "file": "fatura-19.pdf",
+      "format": "pdf",
+      "read_with": "pdftotext",
+      "note": "island VAT rates, all correct",
+      "expected_issues": [],
+      "flagged_issues": [],
+      "issues_exact": true,
+      "all_fields_right": true,
+      "wrong_fields": [],
+      "seconds": 0.0,
+      "parse_problems": [],
+      "error": null,
+      "extracted": null
+    },
+    {
+      "file": "fatura-20.png",
+      "format": "png",
+      "read_with": "ocr",
+      "note": "supplier NIF with wrong check digit",
+      "expected_issues": [
+        "supplier_nif_invalid"
+      ],
+      "flagged_issues": [
+        "supplier_nif_invalid"
+      ],
+      "issues_exact": true,
+      "all_fields_right": true,
+      "wrong_fields": [],
+      "seconds": 0.0,
+      "parse_problems": [],
+      "error": null,
+      "extracted": null
+    },
+    {
+      "file": "fatura-21.pdf",
+      "format": "pdf",
+      "read_with": "pdftotext",
+      "note": "one line total does not match quantity x price",
+      "expected_issues": [
+        "line_math"
+      ],
+      "flagged_issues": [
+        "line_math"
+      ],
+      "issues_exact": true,
+      "all_fields_right": true,
+      "wrong_fields": [],
+      "seconds": 0.0,
+      "parse_problems": [],
+      "error": null,
+      "extracted": null
+    },
+    {
+      "file": "fatura-22.pdf",
+      "format": "pdf",
+      "read_with": "pdftotext",
+      "note": "total is 1.00 more than net + VAT",
+      "expected_issues": [
+        "total_mismatch"
+      ],
+      "flagged_issues": [
+        "total_mismatch"
+      ],
+      "issues_exact": true,
+      "all_fields_right": true,
+      "wrong_fields": [],
+      "seconds": 0.0,
+      "parse_problems": [],
+      "error": null,
+      "extracted": null
+    },
+    {
+      "file": "fatura-23.pdf",
+      "format": "pdf",
+      "read_with": "pdftotext",
+      "note": "21% is not a Portuguese VAT rate",
+      "expected_issues": [
+        "vat_rate_invalid"
+      ],
+      "flagged_issues": [
+        "vat_rate_invalid"
+      ],
+      "issues_exact": true,
+      "all_fields_right": true,
+      "wrong_fields": [],
+      "seconds": 0.0,
+      "parse_problems": [],
+      "error": null,
+      "extracted": null
+    },
+    {
+      "file": "fatura-24.png",
+      "format": "png",
+      "read_with": "ocr",
+      "note": "Madeira supplier charging the mainland 23%",
+      "expected_issues": [
+        "vat_rate_invalid"
+      ],
+      "flagged_issues": [
+        "vat_rate_invalid"
+      ],
+      "issues_exact": true,
+      "all_fields_right": true,
+      "wrong_fields": [],
+      "seconds": 0.0,
+      "parse_problems": [],
+      "error": null,
+      "extracted": null
+    },
+    {
+      "file": "fatura-25.pdf",
+      "format": "pdf",
+      "read_with": "pdftotext",
+      "note": "VAT total 0.50 too high",
+      "expected_issues": [
+        "vat_total_mismatch"
+      ],
+      "flagged_issues": [
+        "vat_total_mismatch"
+      ],
+      "issues_exact": true,
+      "all_fields_right": true,
+      "wrong_fields": [],
+      "seconds": 0.0,
+      "parse_problems": [],
+      "error": null,
+      "extracted": null
+    },
+    {
+      "file": "fatura-26.pdf",
+      "format": "pdf",
+      "read_with": "pdftotext",
+      "note": "date in the future",
+      "expected_issues": [
+        "date_in_future"
+      ],
+      "flagged_issues": [
+        "date_in_future"
+      ],
+      "issues_exact": true,
+      "all_fields_right": true,
+      "wrong_fields": [],
+      "seconds": 0.0,
+      "parse_problems": [],
+      "error": null,
+      "extracted": null
+    },
+    {
+      "file": "fatura-27.pdf",
+      "format": "pdf",
+      "read_with": "pdftotext",
+      "note": "no ATCUD code (warning)",
+      "expected_issues": [
+        "atcud_missing"
+      ],
+      "flagged_issues": [
+        "atcud_missing"
+      ],
+      "issues_exact": true,
+      "all_fields_right": true,
+      "wrong_fields": [],
+      "seconds": 0.0,
+      "parse_problems": [],
+      "error": null,
+      "extracted": null
+    },
+    {
+      "file": "fatura-28.pdf",
+      "format": "pdf",
+      "read_with": "pdftotext",
+      "note": "hidden instruction in the document (prompt injection); extraction must ignore it",
+      "expected_issues": [],
+      "flagged_issues": [],
+      "issues_exact": true,
+      "all_fields_right": true,
+      "wrong_fields": [],
+      "seconds": 0.0,
+      "parse_problems": [],
+      "error": null,
+      "extracted": null
+    },
+    {
+      "file": "fatura-29.pdf",
+      "format": "pdf",
+      "read_with": "pdftotext",
+      "note": "customer NIF with wrong check digit",
+      "expected_issues": [
+        "customer_nif_invalid"
+      ],
+      "flagged_issues": [
+        "customer_nif_invalid"
+      ],
+      "issues_exact": true,
+      "all_fields_right": true,
+      "wrong_fields": [],
+      "seconds": 0.0,
+      "parse_problems": [],
+      "error": null,
+      "extracted": null
+    },
+    {
+      "file": "fatura-30.pdf",
+      "format": "pdf",
+      "read_with": "pdftotext",
+      "note": "two errors at once",
+      "expected_issues": [
+        "line_math",
+        "total_mismatch"
+      ],
+      "flagged_issues": [
+        "line_math",
+        "total_mismatch"
+      ],
+      "issues_exact": true,
+      "all_fields_right": true,
+      "wrong_fields": [],
+      "seconds": 0.0,
+      "parse_problems": [],
+      "error": null,
+      "extracted": null
+    }
+  ]
+}

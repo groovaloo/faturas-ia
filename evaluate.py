@@ -18,7 +18,7 @@ from decimal import Decimal
 from pathlib import Path
 
 from faturas_ia.checks import check
-from faturas_ia.extract import LLMExtractor, read_text
+from faturas_ia.extract import PROMPT_VERSION, LLMExtractor, read_text
 from faturas_ia.model import Invoice
 
 ROOT = Path(__file__).parent
@@ -112,7 +112,7 @@ def main() -> None:
     false_alarms = sum(bool(r["flagged_issues"]) for r in clean)
     injection = [r for r in rows if "injection" in r["note"]]
     summary = {
-        "extractor": extractor_name, "date": EVAL_DATE.isoformat(), "invoices": n,
+        "extractor": extractor_name, "prompt_version": PROMPT_VERSION, "date": EVAL_DATE.isoformat(), "invoices": n,
         "field_accuracy": {f: round(field_hits[f] / n, 3) for f in field_hits},
         "invoices_all_fields_right": sum(r["all_fields_right"] for r in rows),
         "planted_problems": len(planted), "planted_problems_caught": caught,
@@ -137,7 +137,8 @@ def _avg(values):
 
 def report(s: dict, rows: list) -> str:
     lines = [f"# Evaluation: {s['extractor']}", "",
-             f"{s['invoices']} fictitious invoices, evaluation date {s['date']}.", "",
+             f"{s['invoices']} fictitious invoices, prompt version {s['prompt_version']}, "
+             f"evaluation date {s['date']}.", "",
              "| Field | Correct |", "|---|---|"]
     for f, acc in s["field_accuracy"].items():
         lines.append(f"| {f} | {round(acc * s['invoices'])}/{s['invoices']} ({acc:.0%}) |")

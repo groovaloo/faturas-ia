@@ -77,12 +77,19 @@ SCHEMA = {
     "additionalProperties": False,
 }
 
+PROMPT_VERSION = 2
+
 SYSTEM_PROMPT = """You extract data from Portuguese invoices (faturas) into JSON.
 Rules:
 - Copy values exactly as printed. Do not correct, compute or invent anything:
   if the invoice has a wrong sum, copy the wrong sum. If a field is absent, use null.
 - supplier = the company that issued the invoice (top of the page). customer = "Cliente"/"Adquirente".
-- NIF: the 9-digit tax number, digits only.
+- supplier_nif: the 9-digit number printed after "NIF", "NIPC" or "Contribuinte" in the
+  supplier's block (near the supplier name). customer_nif: the one in the customer block.
+  Digits only. Never put another code (ATCUD, invoice number, phone) in a NIF field.
+- supplier_postcode: the full Portuguese postcode, 4 digits, hyphen, 3 digits (e.g. 1000-001).
+- atcud: only the value printed after the label "ATCUD". If the label "ATCUD" does not appear
+  in the document, atcud is null. Never fill it with any other text.
 - invoice_date: convert to YYYY-MM-DD (Portuguese dates are DD/MM/YYYY or DD-MM-YYYY).
 - Numbers: Portuguese format uses a decimal comma (1.234,56 = 1234.56). Output plain numbers.
 - vat_rate: the percentage as a number (23, not 0.23).
